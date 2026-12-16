@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="Webnite"
+run/main_scene="res://course.tscn"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
